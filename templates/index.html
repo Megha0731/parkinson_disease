@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Parkinson's Prediction</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Parkinson's Disease Prediction</h1>
+
+    <form method="POST">
+
+        <input type="text" name="f1" placeholder="MDVP:Fo(Hz)" required>
+        <input type="text" name="f2" placeholder="MDVP:Fhi(Hz)" required>
+        <input type="text" name="f3" placeholder="MDVP:Flo(Hz)" required>
+        <input type="text" name="f4" placeholder="MDVP:Jitter(%)" required>
+        <input type="text" name="f5" placeholder="MDVP:Shimmer" required>
+        <input type="text" name="f6" placeholder="NHR" required>
+        <input type="text" name="f7" placeholder="HNR" required>
+        <input type="text" name="f8" placeholder="RPDE" required>
+        <input type="text" name="f9" placeholder="DFA" required>
+        <input type="text" name="f10" placeholder="spread1" required>
+
+        <button type="submit">Predict</button>
+    </form>
+
+    <h2>{{ prediction }}</h2>
+</div>
+
+</body>
+</html>
